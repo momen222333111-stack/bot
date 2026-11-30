@@ -1,0 +1,8 @@
+node_modules
+session
+subbots
+sub-*
+song.mp3
+*.mp3
+*.py
+package-lock.json
